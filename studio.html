@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Forma Studio — Open-Source Studio Management Software. Finally.</title>
-  <meta name="description" content="Free, flexible, open-source studio management software for yoga and fitness studios. AI-first, built for selling, and running on your own website. Built by a studio owner.">
+  <meta name="description" content="Free, flexible, open-source studio management software for yoga and fitness studios: booking, selling, and built-in marketing. AI-first, running on your own website. Built by a studio owner.">
   <meta property="og:title" content="Forma Studio — Open-source studio management software. Finally.">
   <meta property="og:description" content="Free, flexible, open-source studio management software for yoga and fitness studios. AI-first, built for selling, and running on your own website.">
   <meta property="og:type" content="website">
@@ -58,10 +58,8 @@
       max-width: var(--max-width); margin: 0 auto; padding: 0 32px; height: 72px;
       display: flex; align-items: center; justify-content: space-between;
     }
-    .nav-logo {
-      font-size: 15px; font-weight: 600; letter-spacing: 2.5px;
-      color: var(--text-on-dark); text-transform: uppercase; text-decoration: none;
-    }
+    .nav-logo { display: inline-flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 700; letter-spacing: -0.2px; color: var(--text-on-dark); text-decoration: none; }
+    .nav-mark { width: 26px; height: 26px; flex: none; }
     .nav-links { display: flex; align-items: center; gap: 36px; list-style: none; }
     .nav-links a { color: var(--text-muted-dark); text-decoration: none; font-size: 15px; transition: color 0.2s; }
     .nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--text-on-dark); }
@@ -147,6 +145,7 @@
     .tour-item h3 { font-size: 21px; font-weight: 600; margin: 20px 0 6px; }
     .tour-item p { font-size: 16px; color: var(--text-muted-light); line-height: 1.7; }
     .tour-item .shot { aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; width: 100%; }
+    .mk h3 { font-size: 20px; font-weight: 700; margin-bottom: 10px; letter-spacing: -0.3px; }
     .also { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--light-mid); }
     .also h4 { font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--text-muted-light); margin-bottom: 16px; }
     .also ul { list-style: none; display: flex; flex-wrap: wrap; gap: 10px; }
@@ -297,7 +296,7 @@
   <!-- NAV -->
   <nav>
     <div class="nav-inner">
-      <a href="/studio" class="nav-logo">Forma Studio</a>
+      <a href="/studio" class="nav-logo"><svg class="nav-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1E293B"/><path fill="#EC4899" d="M22 16h22v9H31v5h9v8h-9v10h-9z"/></svg>forma studio</a>
       <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('active')">
         <span></span><span></span><span></span>
       </button>
@@ -327,12 +326,12 @@
     <div class="inner">
       <p class="eyebrow">Forma Studio</p>
       <h1>Open-source studio management software. <span style="color:var(--accent)">Finally.</span></h1>
-      <p class="sub">Free and flexible software for yoga studios, fitness studios, and gyms. AI-first, so you just ask and it does the work. Runs on your own website.</p>
+      <p class="sub">Free and flexible software for yoga studios, fitness studios, and gyms: booking, selling, and marketing in one place. AI-first, so you just ask and it does the work. Runs on your own website.</p>
       <div class="hero-ctas">
         <a href="https://calendar.app.google/4B3roxv2gDkjjVwS9" class="btn-primary" target="_blank" rel="noopener">Book a Demo</a>
         <a href="#tour" class="btn-ghost">See the software</a>
       </div>
-      <p class="hero-micro">Built by a studio owner, for studio owners.</p>
+      <p class="hero-micro">Built by a studio owner, for studio owners. I'm moving my own studio onto it this month.</p>
     </div>
     <div class="inner hero-shot">
       <img src="/img/studio/admin-today.webp" width="1512" height="1230" alt="Forma's Today screen: an assistant box, this week's sales and visits, today's classes, client milestones, first-timers, and who needs a follow-up">
@@ -404,14 +403,57 @@
         <h4>Also built in</h4>
         <ul>
           <li>Intro offers, packs, and memberships</li>
-          <li>Per-class and early-class pricing</li>
+          <li>Memberships that start on purchase, a date, or the first class</li>
+          <li>Waitlists and guest bookings</li>
+          <li>Membership freezes, with your rules</li>
+          <li>Late-cancel and no-show fees, charged the next day</li>
           <li>Appointments and private sessions</li>
           <li>Retail</li>
+          <li>Self check-in kiosk</li>
+          <li>Waivers signed in Forma</li>
+          <li>Payroll, pay rates, and a time clock</li>
+          <li>Staff roles, including your own custom ones</li>
+          <li>A members-only community board</li>
+          <li>Sign-in by email or text code, Google, or Apple</li>
+          <li>Client pages in your studio's colors</li>
           <li>Saved reports with PDF and CSV export</li>
-          <li>Client segments: lapsed, gone quiet, credits expiring</li>
-          <li>Waiver tracking</li>
-          <li>Teacher view of their own classes</li>
+          <li>Your own studio app for iPhone and Android (coming in December)</li>
         </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3b. MARKETING -->
+  <section class="section" id="marketing">
+    <div class="inner">
+      <p class="section-label">Marketing, built in</p>
+      <h2 class="section-title">Emails, texts, and follow-ups, in the same place as your clients.</h2>
+      <p class="section-lede">No separate marketing tool to pay for or keep in sync. Forma already knows who bought an intro, who's gone quiet, and whose pack is running out, so your messages do too.</p>
+      <div class="pillars mk" style="margin-top:40px">
+        <div class="pillar">
+          <h3>Email campaigns</h3>
+          <p>A drag-and-drop builder with ready-made templates. Send now or schedule it, then see who opened and clicked.</p>
+        </div>
+        <div class="pillar">
+          <h3>Automations</h3>
+          <p>Welcome series, intro-ending reminders, win-backs, and birthdays run on their own, and can hand a follow-up to a person on your team.</p>
+        </div>
+        <div class="pillar">
+          <h3>Audiences</h3>
+          <p>Pick who gets what with simple rules: bought an intro, hasn't booked in 30 days, takes Tuesday's 6:30. Save them and use them again.</p>
+        </div>
+        <div class="pillar">
+          <h3>Two-way texting</h3>
+          <p>Text campaigns and one-to-one replies from your studio's own number, with a "needs reply" list for the front desk.</p>
+        </div>
+        <div class="pillar">
+          <h3>Referrals and gift cards</h3>
+          <p>Clients refer friends for dollars or points, and buy gift cards for anyone, right on your website.</p>
+        </div>
+        <div class="pillar">
+          <h3>Banners and opt-outs</h3>
+          <p>Promote your next workshop on your booking pages. Unsubscribes and text opt-outs are handled for you.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -521,7 +563,7 @@
       <div>
         <p class="section-label">What it costs</p>
         <p class="big-num">About $100</p>
-        <p class="big-sub">a month to run the software for a typical studio: hosting, email and AI.</p>
+        <p class="big-sub">a month to run the software for a typical studio: hosting, email and AI. Texting is extra if you use it, about $10–20.</p>
       </div>
       <div class="cost-list">
         <div>
@@ -533,12 +575,12 @@
           <p>Hosting on Render, email delivery, and a little AI, each on an account in your name.</p>
         </div>
         <div>
-          <h4>Keep your marketing tool</h4>
-          <p>Constant Contact, Mailchimp, Klaviyo: whatever you use today stays, and so does its bill.</p>
+          <h4>Marketing included</h4>
+          <p>Email campaigns, automations, and texts are built in. There's no separate marketing tool to pay for.</p>
         </div>
         <div>
           <h4>Nobody can raise it on you</h4>
-          <p>Compare it to your studio software bill and its add-ons, not the tools you'll keep.</p>
+          <p>Compare it to your studio software bill plus its add-ons: marketing, texting, the app.</p>
         </div>
       </div>
     </div>
@@ -564,16 +606,16 @@
         <div class="path featured">
           <p class="path-tag">Most studios</p>
           <h3>Set up for you</h3>
-          <p class="price">One-time setup</p>
-          <p>I move your studio in and set it up on accounts in your name. You own all of it.</p>
+          <p class="price">From $1,000, one time</p>
+          <p>Essentials, $1,000: a new studio, set up and ready to sell. Standard, $2,000: moving from another system, with your data, texting, and branded marketing. Everything on accounts in your name.</p>
           <a href="https://calendar.app.google/4B3roxv2gDkjjVwS9" target="_blank" rel="noopener">Book a demo →</a>
         </div>
         <div class="path">
-          <p class="path-tag">Ongoing help</p>
-          <h3>Community</h3>
-          <p class="price">Coming soon</p>
-          <p>Private chat with other owners and me, plus group office hours. Optional.</p>
-          <a href="#contact">Ask about it →</a>
+          <p class="path-tag">Add-on</p>
+          <h3>Your studio app</h3>
+          <p class="price">$1,000 setup</p>
+          <p>Your own app in the App Store and Google Play, under your studio's name. Optional upkeep: $500 a year.</p>
+          <a href="/studio/how-it-runs#pay">How it works →</a>
         </div>
         <div class="path">
           <p class="path-tag">Built your way</p>
@@ -621,7 +663,7 @@
       <div class="faq">
         <div>
           <h3>Is it really free?</h3>
-          <p>Yes. No license fee, no per-member fee. You pay only for hosting and the services you connect.</p>
+          <p>The software is. No license fee, no per-member fee. You pay about $100 a month for hosting and the services you connect, and a one-time fee if you want me to set it up.</p>
         </div>
         <div>
           <h3>Can anyone cut me off?</h3>
@@ -652,7 +694,7 @@
     <div class="demo-inner">
       <p class="section-label">Book a demo</p>
       <h2 class="section-title">See it running on a real studio.</h2>
-      <p class="section-lede">Thirty minutes over video. I'll walk you through the schedule, checkout, the sales board, and the assistant, and we'll talk about what moving your studio would take. Tell me what would stop you, too.</p>
+      <p class="section-lede">Thirty minutes over video. I'll walk you through the schedule, checkout, the sales board, marketing, and the assistant, and we'll talk about what moving your studio would take. Tell me what would stop you, too.</p>
       <div class="demo-book">
         <a href="https://calendar.app.google/4B3roxv2gDkjjVwS9" class="btn-primary" target="_blank" rel="noopener">Pick a time</a>
         <p class="form-note">Opens my calendar. Choose a slot and you'll get a Google Meet invite.</p>

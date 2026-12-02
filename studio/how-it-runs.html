@@ -22,7 +22,7 @@
 
   <nav>
     <div class="nav-inner">
-      <a href="/studio" class="nav-logo">Forma Studio</a>
+      <a href="/studio" class="nav-logo"><svg class="nav-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1E293B"/><path fill="#EC4899" d="M22 16h22v9H31v5h9v8h-9v10h-9z"/></svg>forma studio</a>
       <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('active')">
         <span></span><span></span><span></span>
       </button>
@@ -56,22 +56,23 @@
         <button class="btn-primary" onclick="window.print()">Download PDF</button>
         <a href="/studio/resources" class="btn-ghost">All resources</a>
       </div>
-      <p class="hero-micro">For studio owners. Updated November 2026.</p>
+      <p class="hero-micro">For studio owners. Updated December 2026.</p>
     </div>
   </section>
 
   <section class="doc">
     <div class="inner">
       <h2>The short version</h2>
-      <p class="lede">The software is free. Running it costs about $100 a month, paid to the companies that host it, not to me. Setup is a one-time fee if you want me to do it.</p>
+      <p class="lede">The software is free. Running it costs about $100 a month, paid to the companies that host it, not to me. Setup is a one-time fee if you want me to do it, from $1,000.</p>
       <ul>
         <li><strong>No license fee, no per-member fee, no contract.</strong></li>
+        <li><strong>Marketing is built in.</strong> Email campaigns, automations and texts come with Forma, so there's no separate marketing tool to pay for.</li>
         <li><strong>Every account is in your studio's name.</strong> Hosting, payments, email. If I disappeared tomorrow, your studio would keep running.</li>
         <li><strong>Your clients book on your own web address,</strong> for example book.yourstudio.com, in your colors.</li>
       </ul>
 
       <h2>What it runs on</h2>
-      <p>Forma is the studio software: schedule, clients, bookings, selling, reports. For hosting, card payments, email and AI it connects to services you choose and own.</p>
+      <p>Forma is the studio software: schedule, clients, bookings, selling, marketing, reports. For hosting, card payments, email, texts and AI it connects to services you choose and own.</p>
       <div class="table-wrap">
         <table>
           <thead><tr><th>Account</th><th>What it does for you</th><th class="price">About, per month</th></tr></thead>
@@ -91,21 +92,24 @@
           <thead><tr><th>Account</th><th>What it does for you</th><th class="price">Cost</th></tr></thead>
           <tbody>
             <tr><td>Card payments (Stripe)</td><td>Takes cards, Apple Pay, Google Pay and bank payments, and pays out to your bank. Your own Stripe account, so saved cards belong to your studio.</td><td class="price">Stripe's standard rate</td></tr>
-            <tr><td>Your marketing tool</td><td>Newsletters and campaigns. Keep what you use: Forma connects to Klaviyo, Constant Contact, Mailchimp and ActiveCampaign.</td><td class="price">What you pay today</td></tr>
+            <tr><td>Texting (Twilio)</td><td>Optional. Two-way texts, text campaigns, reminders and sign-in codes by text, from your studio's own number. U.S. carriers also charge a one-time registration fee.</td><td class="price">About $10&ndash;20 a month</td></tr>
             <tr><td>Your domain</td><td>The web address your booking pages live on.</td><td class="price">You already have it</td></tr>
-            <tr><td>Google sign-in</td><td>Lets clients and staff sign in with Google instead of an emailed code.</td><td class="price">Free</td></tr>
+            <tr><td>Google sign-in</td><td>Lets clients and staff tap "Continue with Google" instead of waiting for a code. Sign in with Apple works too.</td><td class="price">Free</td></tr>
           </tbody>
         </table>
       </div>
       <p>Forma takes no cut of your sales. Card processing is separate on every platform; here it goes straight from Stripe to you.</p>
 
-      <h2>What you pay me for</h2>
+      <h2 id="pay">What you pay me for</h2>
       <p>Only help, and only if you want it.</p>
       <div class="table-wrap">
         <table>
           <thead><tr><th>Option</th><th>What you get</th><th class="price">Cost</th></tr></thead>
           <tbody>
-            <tr><td>Set up for you</td><td>I open and connect everything on accounts in your name, build your studio (classes, pricing, policies, staff, branding), move your data, and hand it over.</td><td class="price">One-time fee,<br>quoted after we talk</td></tr>
+            <tr><td>Essentials setup</td><td>For a new studio. I connect your accounts, build your studio (classes, pricing, policies, staff, waiver, branding), bring over your contact list, and hand it over. Forma's ready-made emails and automations are there for you to turn on.</td><td class="price">$1,000, one time</td></tr>
+            <tr><td>Standard setup</td><td>For a studio moving from another system. Everything in Essentials, plus your memberships, packs, bookings and gift cards moved over, texting and Google sign-in, five branded automations, one campaign built together, and a watched first week.</td><td class="price">$2,000, one time</td></tr>
+            <tr><td>Your studio app</td><td>Your own app in the App Store and Google Play, under your studio's name, with push notifications and check-in from the phone. You open the two developer accounts (Apple $99 a year, Google $25 once) and invite me; I do the rest.</td><td class="price">$1,000 setup</td></tr>
+            <tr><td>App upkeep</td><td>I keep your app current with Apple's and Google's yearly rules and ship native updates.</td><td class="price">$500 a year, or $45 a month</td></tr>
             <tr><td>Help afterwards</td><td>An owners' community and group office hours. One-on-one help or custom work when you need it.</td><td class="price">One-on-one is<br>billed by the hour</td></tr>
             <tr><td>Set it up yourself</td><td>Download the code and run it on your own hosting. Full features. Opens with the public open-source release.</td><td class="price">Free</td></tr>
           </tbody>
@@ -122,9 +126,9 @@
       </ul>
 
       <h2>How to compare it with what you pay now</h2>
-      <p>Compare the $100 with your current studio software bill and its add-ons (branded app fees, extra locations, reporting tiers). Leave out the tools you will keep either way, like your marketing platform. If your current software bundles marketing, add the cost of a marketing tool to Forma's side so the comparison is fair.</p>
+      <p>Compare the $100 with your current studio software bill plus everything you pay on top of it: your marketing or email tool, texting, branded app fees, extra locations, reporting tiers. Forma's marketing is built in, so that tool comes off the list. Add texting (about $10&ndash;20) to Forma's side if you use it.</p>
       <p class="more">More guides: <a href="/studio/how-it-runs">How Forma runs and what it costs</a> · <a href="/studio/moving">Moving to Forma</a> · <a href="/studio/accounts">Accounts to open</a> · <a href="/studio/questions">Questions owners ask</a> · <a href="/studio/security">Security</a></p>
-      <p class="print-only">Forma Studio · forma.consulting/studio/how-it-runs · polina@forma.consulting · November 2026</p>
+      <p class="print-only">Forma Studio · forma.consulting/studio/how-it-runs · polina@forma.consulting · December 2026</p>
     </div>
   </section>
 

@@ -58,10 +58,8 @@
       max-width: var(--max-width); margin: 0 auto; padding: 0 32px; height: 72px;
       display: flex; align-items: center; justify-content: space-between;
     }
-    .nav-logo {
-      font-size: 15px; font-weight: 600; letter-spacing: 2.5px;
-      color: var(--text-on-dark); text-transform: uppercase; text-decoration: none;
-    }
+    .nav-logo { display: inline-flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 700; letter-spacing: -0.2px; color: var(--text-on-dark); text-decoration: none; }
+    .nav-mark { width: 26px; height: 26px; flex: none; }
     .nav-links { display: flex; align-items: center; gap: 36px; list-style: none; }
     .nav-links a { color: var(--text-muted-dark); text-decoration: none; font-size: 15px; transition: color 0.2s; }
     .nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--text-on-dark); }
@@ -328,7 +326,7 @@
   <!-- NAV -->
   <nav>
     <div class="nav-inner">
-      <a href="/" class="nav-logo">Forma Consulting</a>
+      <a href="/" class="nav-logo"><svg class="nav-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1E293B"/><path fill="#EC4899" d="M22 16h22v9H31v5h9v8h-9v10h-9z"/></svg>forma consulting</a>
       <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('active')">
         <span></span><span></span><span></span>
       </button>
@@ -505,7 +503,7 @@
         <div class="case-card">
           <p class="case-number">SOFTWARE I BUILT</p>
           <h3>Forma Studio</h3>
-          <p class="case-intro">My open-source studio management software. The live demo runs entirely on AWS.</p>
+          <p class="case-intro">My open-source studio management software. My own studio's copy runs on AWS, on accounts the studio owns.</p>
           <ul>
             <li>Load balancer, app servers, and a managed AWS database</li>
             <li>Setup written as code, so a new studio can be stood up quickly</li>
