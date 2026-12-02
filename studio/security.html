@@ -62,10 +62,8 @@
       max-width: var(--max-width); margin: 0 auto; padding: 0 32px; height: 72px;
       display: flex; align-items: center; justify-content: space-between;
     }
-    .nav-logo {
-      font-size: 15px; font-weight: 600; letter-spacing: 2.5px;
-      color: var(--text-on-dark); text-transform: uppercase; text-decoration: none;
-    }
+    .nav-logo { display: inline-flex; align-items: center; gap: 10px; font-size: 18px; font-weight: 700; letter-spacing: -0.2px; color: var(--text-on-dark); text-decoration: none; }
+    .nav-mark { width: 26px; height: 26px; flex: none; }
     .nav-links { display: flex; align-items: center; gap: 36px; list-style: none; }
     .nav-links a { color: var(--text-muted-dark); text-decoration: none; font-size: 15px; transition: color 0.2s; }
     .nav-links a:hover, .nav-links a[aria-current="page"] { color: var(--text-on-dark); }
@@ -297,7 +295,7 @@
   <!-- NAV -->
   <nav>
     <div class="nav-inner">
-      <a href="/studio" class="nav-logo">Forma Studio</a>
+      <a href="/studio" class="nav-logo"><svg class="nav-mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1E293B"/><path fill="#EC4899" d="M22 16h22v9H31v5h9v8h-9v10h-9z"/></svg>forma studio</a>
       <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('active')">
         <span></span><span></span><span></span>
       </button>
@@ -332,7 +330,7 @@
         <a href="#protections" class="btn-primary">See how it's protected</a>
         <a href="#technical" class="btn-ghost">Technical details</a>
       </div>
-      <p class="hero-micro">For studio owners. Updated November 2026.</p>
+      <p class="hero-micro">For studio owners. Updated December 2026.</p>
     </div>
   </section>
 
@@ -387,7 +385,7 @@
         <div class="protect">
           <span class="num">3</span>
           <h3>No passwords to steal</h3>
-          <p>Clients and staff sign in with Google or a one-time code sent to their email. Codes expire in 15 minutes and stop working after 5 wrong tries.</p>
+          <p>Clients and staff sign in with a one-time code sent to their email or phone, or with Google or Apple. Codes expire in 15 minutes and stop working after 5 wrong tries. A phone number signs someone in only after they've confirmed it.</p>
         </div>
         <div class="protect">
           <span class="num">4</span>
@@ -455,8 +453,8 @@
               <tr><td>Isolation</td><td>One Render workspace per studio, owned by the studio. Every setup is created from the same Blueprint (<code>render.yaml</code>), so they are identical and repeatable.</td><td class="status"><span class="pill ok">Standard setup</span></td></tr>
               <tr><td>Network</td><td>App reaches the database over Render's private network. External database access disabled at setup (it is open to any IP with the password by default).</td><td class="status"><span class="pill ok">Standard setup</span></td></tr>
               <tr><td>Encryption</td><td>In transit: automatic TLS certificates, and an HSTS header so browsers only ever use https. At rest: AES-256 for the database and its backups.</td><td class="status"><span class="pill ok">Included</span></td></tr>
-              <tr><td>Sign-in &amp; sessions</td><td>Passwordless: Google (OIDC + PKCE, verified email only) or emailed link + 6-digit code, stored hashed, single use, 15-min expiry, burned after 5 wrong guesses. Signed httpOnly/secure cookies; staff sessions 30 days, clients 180.</td><td class="status"><span class="pill ok">Built</span></td></tr>
-              <tr><td>Access</td><td>Server-enforced staff roles (admin, manager, instructor), checked on every action. Read-only database login for reports. A separate front-desk role, custom roles, and an app database role that cannot alter or drop tables.</td><td class="status"><span class="pill ok">Roles built</span><span class="pill wip">Front desk, custom roles, DB role: building</span></td></tr>
+              <tr><td>Sign-in &amp; sessions</td><td>Passwordless: Google (OIDC + PKCE, verified email only), Sign in with Apple, an emailed link + 6-digit code, or a 6-digit code by text to a confirmed phone (Twilio Verify). Codes stored hashed, single use, 15-min expiry, burned after 5 wrong guesses. Signed httpOnly/secure cookies; staff sessions 30 days, clients 180.</td><td class="status"><span class="pill ok">Built</span></td></tr>
+              <tr><td>Access</td><td>Server-enforced staff roles (admin, manager, front desk, instructor, plus custom roles the owner defines), checked on every action. Read-only database login for reports. An app database role that cannot alter or drop tables.</td><td class="status"><span class="pill ok">Roles built</span><span class="pill wip">DB role: building</span></td></tr>
               <tr><td>Attack protection</td><td>Render DDoS protection (Cloudflare network) on every web service. App-level limits on sign-in emails (5 per account per 15 minutes), code guesses, new accounts and assistant use. Security headers (frame-ancestors 'none', nosniff, Referrer-Policy, HSTS). Limits on the API and a full script policy (CSP).</td><td class="status"><span class="pill ok">DDoS: included</span><span class="pill ok">Limits, headers: built</span><span class="pill wip">API limits, script policy: building</span></td></tr>
               <tr><td>Secrets</td><td>Keys stored as Render environment variables, never in code; repo history scanned clean. Email, AI and Stripe accounts are in the studio's name.</td><td class="status"><span class="pill ok">Standard setup</span></td></tr>
               <tr><td>Backups</td><td>Database point-in-time recovery (7 days on Render's Pro workspace, the standard setup) plus on-demand exports. Photos are stored in the database, so the same backups cover them.</td><td class="status"><span class="pill ok">Included</span></td></tr>
