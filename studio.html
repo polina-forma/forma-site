@@ -9,7 +9,7 @@
   <meta property="og:description" content="Free, flexible, open-source studio management software for yoga and fitness studios. AI-first, built for selling, and running on your own website.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://forma.consulting/studio">
-  <meta property="og:image" content="https://forma.consulting/img/studio/admin-today.webp">
+  <meta property="og:image" content="https://forma.consulting/img/studio/studio-og.png">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
@@ -146,6 +146,7 @@
     .tour { display: grid; grid-template-columns: 1fr 1fr; gap: 48px 40px; margin-top: 56px; }
     .tour-item h3 { font-size: 21px; font-weight: 600; margin: 20px 0 6px; }
     .tour-item p { font-size: 16px; color: var(--text-muted-light); line-height: 1.7; }
+    .tag { display: inline-block; vertical-align: middle; font-size: 11px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; color: var(--accent-hover); border: 1px solid currentColor; border-radius: 999px; padding: 2px 8px; margin-left: 6px; }
     .tour-item .shot { aspect-ratio: 16 / 10; object-fit: cover; object-position: top left; width: 100%; }
     .also { margin-top: 56px; padding-top: 32px; border-top: 1px solid var(--light-mid); }
     .also h4 { font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: var(--text-muted-light); margin-bottom: 16px; }
@@ -327,15 +328,15 @@
     <div class="inner">
       <p class="eyebrow">Forma Studio</p>
       <h1>Open-source studio management software. <span style="color:var(--accent)">Finally.</span></h1>
-      <p class="sub">Free and flexible software for yoga studios, fitness studios, and gyms. AI-first, so you just ask and it does the work. Runs on your own website.</p>
+      <p class="sub">Free and flexible software for yoga studios, fitness studios, and gyms. AI-first, so you just ask and it does the work. Runs on your own website and your studio's own app.</p>
       <div class="hero-ctas">
         <a href="https://calendar.app.google/4B3roxv2gDkjjVwS9" class="btn-primary" target="_blank" rel="noopener">Book a Demo</a>
         <a href="#tour" class="btn-ghost">See the software</a>
       </div>
-      <p class="hero-micro">Built by a studio owner, for studio owners.</p>
+      <p class="hero-micro">Built by a studio owner, for studio owners. Opens to all studios in February 2027.</p>
     </div>
     <div class="inner hero-shot">
-      <img src="/img/studio/admin-today.webp" width="1512" height="1230" alt="Forma's Today screen: an assistant box, this week's sales and visits, today's classes, client milestones, first-timers, and who needs a follow-up">
+      <img src="/img/studio/admin-today-v2.webp" width="1512" height="693" alt="Forma's Today screen: an assistant box with suggested questions, today's sales, reservations, check-ins and members, today's classes, and a Needs you list">
     </div>
   </section>
 
@@ -395,9 +396,9 @@
           <p>Visits, plan, lifetime spend, and notes at a glance. Book, sell, give credits, or ask the assistant about anyone from one screen.</p>
         </div>
         <div class="tour-item">
-          <img class="shot" src="/img/studio/admin-report-sales.webp" width="1512" height="675" alt="Sales report with totals, orders, average order, and a chart of sales by category">
+          <img class="shot" src="/img/studio/admin-reports-dashboard.webp" width="1512" height="873" style="aspect-ratio:auto" alt="Reports dashboard for November compared with October: sales, check-ins, average per class, utilization, members, revenue per member, first visits, and intro offers sold">
           <h3>Reports</h3>
-          <p>Sales, attendance, teachers, memberships, intro conversion, and at-risk members, ready to open. Export to CSV or PDF, or build your own.</p>
+          <p>A dashboard of sales, visits, and members for any period, next to the period you compare it with. Plus ready reports for attendance, teachers, intro conversion, and at-risk members. Export to CSV or PDF, or build your own.</p>
         </div>
       </div>
       <div class="also">
@@ -467,11 +468,43 @@
     </div>
   </section>
 
+  <!-- 5b. MARKETING -->
+  <section class="section tint" id="marketing">
+    <div class="inner">
+      <p class="section-label">Marketing built in</p>
+      <h2 class="section-title">Emails and texts, from the same place your clients book.</h2>
+      <p class="section-lede">Campaigns and automations run inside Forma, on your real bookings, visits, and purchases. No list to export, no second tool to pay for or keep in sync.</p>
+      <div class="tour">
+        <div class="tour-item">
+          <img class="shot" src="/img/studio/admin-email-builder.webp" width="1512" height="680" alt="The email builder: blocks to add on the left, the email in the middle, and settings for colors and fonts on the right">
+          <h3>Campaigns</h3>
+          <p>One email, one text, or a run of both about the same thing, each with its own date and audience. Build emails block by block in your colors, or upload a design from Canva.</p>
+        </div>
+        <div class="tour-item">
+          <img class="shot" src="/img/studio/admin-automation.webp" width="1460" height="1284" alt="A winback automation: starts when someone joins No class in 30 days, sends an email, waits 30 days, sends a second email, waits 7 days, then splits on whether they clicked">
+          <h3>Automations</h3>
+          <p>Set it once and it keeps working: a winback at 30, 60, and 90 days away, a birthday note, an intro follow-up. Mix emails, texts, waits, and if/then steps, and hand the team a call when a message isn't enough.</p>
+        </div>
+      </div>
+      <div class="vs" style="margin-top:48px">
+        <div class="us">
+          <h4>Audiences that keep up</h4>
+          <p>Choose people by last class, teacher, credits left, membership, or what they bought. The list updates itself, so whoever fits on send day gets the message.</p>
+        </div>
+        <div class="us">
+          <h4>Results you can act on</h4>
+          <p>Clicks, opens, and text replies for every campaign, and who converted for every automation. Replies land in the studio's text inbox, so the front desk answers in one place.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- 6. YOUR WEBSITE -->
-  <section class="section tint">
+  <section class="section">
     <div class="inner">
       <p class="section-label">Your website</p>
       <h2 class="section-title">Your clients book with you, not with your software company.</h2>
+      <p class="section-lede">On your website, on their phone, and in an app with your studio's name on it.</p>
       <div class="vs">
         <div>
           <h4>With many platforms</h4>
@@ -485,6 +518,16 @@
       <div style="margin-top:48px">
         <img class="shot" src="/img/studio/portal-offer.webp" width="1512" height="740" alt="A studio's own booking page with its intro offer and weekly schedule">
         <p class="caption">The studio's own booking page, with its intro offer front and center.</p>
+      </div>
+      <div class="tour">
+        <div class="tour-item">
+          <h3>Made for phones</h3>
+          <p>Most clients book from their phone, so every client page is built for one first: the schedule, checkout with Apple Pay and Google Pay, their classes and credits, and signing a waiver.</p>
+        </div>
+        <div class="tour-item">
+          <h3>Your studio's own app <span class="tag">February 2027</span></h3>
+          <p>In the App Store and Google Play under your studio's name, icon, and colors. Clients get push notifications, check in from their phone when they arrive, and links from your emails open straight in the app. No branded-app fee.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -520,8 +563,8 @@
     <div class="inner cost">
       <div>
         <p class="section-label">What it costs</p>
-        <p class="big-num">About $100</p>
-        <p class="big-sub">a month to run the software for a typical studio: hosting, email and AI.</p>
+        <p class="big-num">$100&ndash;150</p>
+        <p class="big-sub">a month to run the software for a typical studio: hosting, email, texting, and AI.</p>
       </div>
       <div class="cost-list">
         <div>
@@ -530,15 +573,15 @@
         </div>
         <div>
           <h4>You pay running costs directly</h4>
-          <p>Hosting on Render, email delivery, and a little AI, each on an account in your name.</p>
+          <p>Hosting on Render, email delivery, texting, and a little AI, each on an account in your name.</p>
         </div>
         <div>
-          <h4>Keep your marketing tool</h4>
-          <p>Constant Contact, Mailchimp, Klaviyo: whatever you use today stays, and so does its bill.</p>
+          <h4>Marketing included</h4>
+          <p>Email and text campaigns are built in. Prefer your own tool? Forma connects to Klaviyo, Mailchimp, Constant Contact, and ActiveCampaign.</p>
         </div>
         <div>
           <h4>Nobody can raise it on you</h4>
-          <p>Compare it to your studio software bill and its add-ons, not the tools you'll keep.</p>
+          <p>Compare it to your studio software bill plus its add-ons, including your marketing tool.</p>
         </div>
       </div>
     </div>
@@ -558,14 +601,14 @@
           <p class="path-tag">Do it yourself</p>
           <h3>Self-host</h3>
           <p class="price">Free</p>
-          <p>Download the code and run it on your own hosting. Full features, no license.</p>
+          <p>Download the code and run it on your own hosting. Full features, no license. Public release in February 2027.</p>
           <a href="#contact">Get notified at release →</a>
         </div>
         <div class="path featured">
           <p class="path-tag">Most studios</p>
           <h3>Set up for you</h3>
-          <p class="price">One-time setup</p>
-          <p>I move your studio in and set it up on accounts in your name. You own all of it.</p>
+          <p class="price">From $1,000</p>
+          <p>One-time. I move your studio in and set it up on accounts in your name. You own all of it. Your studio's own app is $1,000 more.</p>
           <a href="https://calendar.app.google/4B3roxv2gDkjjVwS9" target="_blank" rel="noopener">Book a demo →</a>
         </div>
         <div class="path">
