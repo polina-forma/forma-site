@@ -66,61 +66,80 @@
       <ul>
         <li><strong>Use a studio email address,</strong> such as info@yourstudio.com, not a personal one. The accounts should belong to the business.</li>
         <li><strong>Turn on 2-step verification</strong> on every account, and on the email inbox itself. Sign-in codes go to your inbox, so your inbox is your key.</li>
-        <li><strong>Never send anyone a password.</strong> Each service lets you invite a team member. Invite me that way, and remove me whenever you like. Keep your own logins in a password manager.</li>
+        <li><strong>Never send anyone a password, key or code.</strong> Each service lets you invite a team member. Invite Forma at <strong>support@forma.consulting</strong>, and remove us whenever you like. Keep your own logins in a password manager.</li>
       </ul>
 
       <h2>Required</h2>
       <ul class="checklist">
         <li><h3>Hosting: Render</h3>
           <p>Runs Forma and stores your studio's data.</p>
-          <p class="meta"><strong>You do:</strong> create the account with your studio email and card, turn on 2-step login, choose the Pro workspace, invite me as a team member. <strong>Cost:</strong> about $75&ndash;80 a month.</p></li>
+          <p class="meta"><strong>You do:</strong> create the account with your studio email and card, turn on 2-step login, choose the Pro workspace, and invite support@forma.consulting as a team member. Don't create anything else; Forma does that. <strong>Cost:</strong> about $75&ndash;80 a month.</p>
+          <img class="shot" src="/img/accounts/render-team.png" alt="Render Team Members section with the Upgrade to Pro banner highlighted" loading="lazy">
+          <p class="shot-cap">In Render: Settings &rarr; Team Members. On the free Hobby plan you'll see this banner: click Upgrade to choose Pro, then invite support@forma.consulting here.</p></li>
         <li><h3>Card payments: Stripe</h3>
           <p>Takes payments and pays out to your bank. If you already have a Stripe account for the studio, we use it.</p>
-          <p class="meta"><strong>You do:</strong> create the account in the business's legal name, add your bank account, finish Stripe's verification, invite me as a team member. <strong>Cost:</strong> Stripe's standard card rate; no monthly fee.</p></li>
+          <p class="meta"><strong>You do:</strong> create the account in the business's legal name (have your EIN ready), add your bank account, finish Stripe's verification, and invite support@forma.consulting as an Administrator. <strong>Cost:</strong> Stripe's standard card rate; no monthly fee.</p>
+          <img class="shot" src="/img/accounts/stripe-invite.png" alt="Stripe Add member form with the email box and the Administrator role highlighted" loading="lazy">
+          <p class="shot-cap">In Stripe: Settings &rarr; Team and security &rarr; Add member. Type support@forma.consulting, tick Administrator, then Send invites.</p></li>
         <li><h3>Email delivery: Resend</h3>
-          <p>Sends confirmations, reminders, receipts and sign-in codes from your studio's address.</p>
-          <p class="meta"><strong>You do:</strong> create the account and invite me. I give you a few records to add to your domain so email arrives from your address. <strong>Cost:</strong> about $20 a month.</p></li>
+          <p>Sends confirmations, reminders, receipts, sign-in codes and your email campaigns from your studio's address.</p>
+          <p class="meta"><strong>You do:</strong> create the account and invite support@forma.consulting as an Admin. Forma adds your domain and gives you a few records to add, so email arrives from your address. <strong>Cost:</strong> about $20 a month.</p>
+          <img class="shot" src="/img/accounts/resend-invite.png" alt="Resend invite form with the email box and the Admin role highlighted" loading="lazy">
+          <p class="shot-cap">In Resend: Settings &rarr; Team &rarr; Invite. Type support@forma.consulting, choose Admin, then Invite.</p></li>
         <li><h3>Your domain</h3>
           <p>Your booking pages live at an address like book.yourstudio.com.</p>
-          <p class="meta"><strong>You do:</strong> find the login for wherever your domain is managed (GoDaddy, Squarespace, Wix, Google, Namecheap). I tell you exactly which records to add, or you invite me to add them. <strong>Cost:</strong> nothing new.</p></li>
+          <p class="meta"><strong>You do:</strong> find the login for wherever your domain is managed (GoDaddy, Squarespace, Wix, Google, Namecheap, Cloudflare) and check you can open its DNS settings. Forma tells you exactly which records to add, or you invite support@forma.consulting to add them. <strong>Cost:</strong> nothing new.</p></li>
       </ul>
 
       <h2>Recommended</h2>
       <ul class="checklist">
+        <li><h3>Texting: Twilio (start this one early)</h3>
+          <p>Two-way texting from your studio's number: reminders, text campaigns and automations, sign-in codes by text, and client replies straight into Forma. U.S. carriers require every business that texts to register first, and approval takes 2&ndash;4 weeks, so open this account first.</p>
+          <p class="meta"><strong>You do:</strong> create the account with your studio email, upgrade it from the free trial, turn on 2-step login, and invite support@forma.consulting as an Administrator. Don't buy a phone number yet. We fill in the carrier registration together on a call. <strong>Cost:</strong> about 1&ndash;2&cent; a text plus a small monthly number and registration fee, usually $10&ndash;20 a month.</p>
+          <img class="shot" src="/img/accounts/twilio-role.png" alt="Twilio role list with Administrator highlighted" loading="lazy">
+          <p class="shot-cap">In Twilio: Settings &rarr; Account settings &rarr; User management &rarr; Invite users. On the first screen, pick the Administrator role, then Next.</p>
+          <img class="shot" src="/img/accounts/twilio-email.png" alt="Twilio invite screen with the email box highlighted" loading="lazy">
+          <p class="shot-cap">Type support@forma.consulting, click the plus sign, then Next and send the invite on the Review screen.</p></li>
         <li><h3>Google sign-in</h3>
           <p>Lets clients and staff tap "Continue with Google" instead of waiting for an emailed code.</p>
-          <p class="meta"><strong>You do:</strong> create a Google Cloud project with your studio's Google account and invite me. Google needs a privacy policy published on your website. <strong>Cost:</strong> free.</p></li>
-        <li><h3>Texting: Twilio</h3>
-          <p>Sends text campaigns, automations and reminders from your studio's number, and brings replies into Forma. Skip it if you don't text clients.</p>
-          <p class="meta"><strong>You do:</strong> create the account with your studio email, register the business for texting (U.S. carriers require it; I walk you through the form), and invite me. <strong>Cost:</strong> about 1&ndash;2&cent; a text, usually $10&ndash;20 a month.</p></li>
+          <p class="meta"><strong>You do:</strong> create a Google Cloud project with your studio's Google account and invite support@forma.consulting. Google needs a privacy policy published on your website. <strong>Cost:</strong> free.</p></li>
         <li><h3>AI key: Anthropic or Google</h3>
           <p>Powers the assistant and AI-written reports. Skip it if you'd rather not use AI; everything else works without it.</p>
-          <p class="meta"><strong>You do:</strong> create the account, add a card, and set a monthly spending cap. I connect the key. <strong>Cost:</strong> about $5&ndash;10 a month for a typical studio.</p></li>
+          <p class="meta"><strong>You do:</strong> create the account, add a card, and set a monthly spending cap. On the setup call you create the key and paste it into Forma's Studio setup screen yourself, so it never passes through anyone else. <strong>Cost:</strong> about $5&ndash;10 a month for a typical studio.</p></li>
       </ul>
 
-      <h2>Optional</h2>
+      <h2>Your own app (a separate add-on)</h2>
+      <p>Your studio's app in the App Store and Google Play, under your name. Apple and Google require the business itself to publish it, so these accounts are yours too. Start early: the steps below can take 1&ndash;3 weeks in total.</p>
       <ul class="checklist">
-        <li><h3>Your marketing tool, if you keep one</h3>
-          <p>Email and text campaigns are built into Forma, so most studios don't need one. If you'd rather keep yours, Forma connects to Klaviyo, Constant Contact, Mailchimp and ActiveCampaign and keeps your list and tags current.</p>
-          <p class="meta"><strong>You do:</strong> invite me, or create an access key when I ask. <strong>Cost:</strong> what you pay today.</p></li>
-        <li><h3>Your own app: Apple and Google developer accounts</h3>
-          <p>Puts your studio's app in the App Store and Google Play under your name. Apple and Google require the business itself to publish it, so the accounts are yours.</p>
-          <p class="meta"><strong>You do:</strong> enroll the business with Apple (it asks for a free D-U-N-S number, which can take a week or two) and with Google Play, then invite me. <strong>Cost:</strong> Apple $99 a year, Google $25 one time.</p></li>
-        <li><h3>A password manager</h3>
-          <p>One safe place for every login above, controlled by you. 1Password and Bitwarden both work well.</p></li>
+        <li><h3>D-U-N-S number</h3>
+          <p class="meta"><strong>You do:</strong> look up or request your business's free D-U-N-S number from Dun &amp; Bradstreet. Apple asks for it. <strong>Takes:</strong> about a week if you don't have one.</p></li>
+        <li><h3>Apple Developer Program</h3>
+          <p class="meta"><strong>You do:</strong> enroll as an organization (not as an individual), using your D-U-N-S number. Then invite apps@forma.consulting as an Admin in App Store Connect, turn on API access, and accept Apple's agreements. <strong>Cost:</strong> $99 a year. <strong>Takes:</strong> 1&ndash;3 weeks for Apple's review.</p></li>
+        <li><h3>Google Play Console</h3>
+          <p class="meta"><strong>You do:</strong> open a developer account as an organization and invite apps@forma.consulting as an Admin. <strong>Cost:</strong> $25 one time. <strong>Takes:</strong> a few days.</p></li>
       </ul>
+      <p>Ask for the step-by-step App setup guide, with screenshots of each screen.</p>
+
+      <h2>Marketing tool</h2>
+      <p>You don't need one. Email and text campaigns, automations and audiences are built into Forma. If you'd rather keep an outside tool, connecting it is custom work, quoted separately.</p>
+
+      <h2>A password manager</h2>
+      <p>One safe place for every login above, controlled by you. 1Password and Bitwarden both work well.</p>
 
       <h2>Also have ready</h2>
       <ul>
+        <li>Your business's legal name and EIN.</li>
         <li>Your logo and one brand color.</li>
         <li>Links to your terms, privacy policy and text-message terms, if you send texts.</li>
         <li>Your waiver wording.</li>
         <li>The end date and notice period of your current software contract.</li>
       </ul>
 
-      <div class="note"><p><strong>If I disappear:</strong> every account above is yours, so your studio keeps running, and any developer can take over from the same logins.</p></div>
+      <div class="note"><p><strong>Want help opening them?</strong> Account setup help is a screen-share where you click and I guide, billed by the hour. I never hold your logins.</p></div>
+
+<div class="note"><p><strong>If I disappear:</strong> every account above is yours, so your studio keeps running, and any developer can take over from the same logins.</p></div>
       <p class="more">More guides: <a href="/studio/how-it-runs">How Forma runs and what it costs</a> · <a href="/studio/moving">Moving to Forma</a> · <a href="/studio/accounts">Accounts to open</a> · <a href="/studio/questions">Questions owners ask</a> · <a href="/studio/security">Security</a></p>
-      <p class="print-only">Forma Studio · forma.consulting/studio/accounts · polina@forma.consulting · December 2026</p>
+      <p class="print-only">Forma Studio · forma.consulting/studio/accounts · support@forma.consulting · December 2026</p>
     </div>
   </section>
 
