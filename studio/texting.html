@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Set Up Texting for Forma Studio: Twilio Registration Guide</title>
+  <meta name="description" content="Step-by-step Twilio setup for studio owners: open the account, buy a number, register your brand and campaign, with the exact wording to paste.">
+  <meta property="og:title" content="Set up texting | Forma Studio">
+  <meta property="og:description" content="Step-by-step Twilio setup for studio owners: open the account, buy a number, register your brand and campaign, with the exact wording to paste.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://forma.consulting/studio/texting">
+  <meta property="og:image" content="https://forma.consulting/img/studio/admin-today.webp">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/studio/docs.css">
+</head>
+<body>
+
+  <nav>
+    <div class="nav-inner">
+      <a href="/studio" class="nav-logo">Forma Studio</a>
+      <button class="nav-toggle" aria-label="Menu" onclick="document.querySelector('.nav-links').classList.toggle('active')">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="/">Forma Consulting</a></li>
+        <li class="has-menu">
+          <button class="menu-btn" aria-haspopup="true" aria-current="true">Resources <svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5"/></svg></button>
+          <div class="submenu">
+            <ul>
+              <li><a href="/studio/videos">Video walkthroughs<small>One-minute videos of everyday tasks</small></a></li>
+              <li><a href="/studio/how-it-runs">How it runs and what it costs<small>Where it lives and the monthly costs</small></a></li>
+              <li><a href="/studio/moving">Moving to Forma<small>The steps from first call to switch day</small></a></li>
+              <li><a href="/studio/accounts">Accounts to open<small>The accounts Forma runs on, in your name</small></a></li>
+              <li><a href="/studio/texting" aria-current="page">Set up texting<small>Twilio registration, step by step</small></a></li>
+              <li><a href="/studio/questions">Questions owners ask<small>Straight answers</small></a></li>
+              <li><a href="/studio/security">Security<small>How your studio's data stays safe</small></a></li>
+              <li><a href="/studio/resources">All resources<small>Every guide in one place</small></a></li>
+            </ul>
+          </div>
+        </li>
+        <li><a href="https://calendar.app.google/4B3roxv2gDkjjVwS9" class="nav-cta" target="_blank" rel="noopener">Book a Demo</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="inner">
+      <p class="eyebrow"><a href="/studio">Forma Studio</a> · <a href="/studio/resources">Resources</a></p>
+      <h1>Set up <span style="color:var(--accent)">texting.</span></h1>
+      <p class="sub">Two-way texting runs on a Twilio account in your studio's name. U.S. carriers make every business that texts register first. This guide walks you through all of it, with the exact wording to paste.</p>
+      <div class="hero-ctas">
+        <button class="btn-primary" onclick="window.print()">Download PDF</button>
+        <a href="/studio/accounts" class="btn-ghost">All accounts</a>
+      </div>
+      <p class="hero-micro">For studio owners. About 45 minutes of your time, then 1&ndash;2 weeks of waiting on approvals. Updated December 2026.</p>
+    </div>
+  </section>
+
+  <section class="doc">
+    <div class="inner">
+      <h2>Before you start</h2>
+      <ul>
+        <li><strong>Your EIN and legal business name,</strong> exactly as they appear on your IRS letter (the CP 575 or 147C). The registration is matched against IRS records, so "O2 Studio LLC" and "O2 Studio, LLC" are not the same.</li>
+        <li><strong>Your business address,</strong> the same one the IRS has.</li>
+        <li><strong>Two pages live on your website:</strong> a Privacy Policy and a Mobile Terms page (templates at the bottom of this page). Carriers open both links before they approve you.</li>
+        <li><strong>Your studio email and phone,</strong> and the name, title, email and phone of the person registering (usually you, as owner).</li>
+        <li><strong>A card</strong> for the Twilio account.</li>
+      </ul>
+
+      <h2>What it costs</h2>
+      <div class="table-wrap"><table>
+        <tr><th>Item</th><th>Cost</th></tr>
+        <tr><td>Brand registration (one time)</td><td>$4.50</td></tr>
+        <tr><td>Campaign review (one time)</td><td>$15</td></tr>
+        <tr><td>Campaign (monthly)</td><td>$1.50 a month</td></tr>
+        <tr><td>Local phone number</td><td>about $1.15 a month</td></tr>
+        <tr><td>Texts</td><td>about 1&ndash;2&cent; each, sent or received</td></tr>
+      </table></div>
+      <p>A typical studio pays $10&ndash;20 a month in all. Fees are set by Twilio and the carriers and can change.</p>
+
+      <h2>How long it takes</h2>
+      <p>Your business profile is reviewed in up to 3 business days, the brand in minutes to a few days, and the campaign in up to 5 business days. Mindful Owl Yoga's went through in 3 days. Start as soon as you can: Forma can go live without texting, but you'll want it on day one.</p>
+
+      <h2>The steps</h2>
+      <ol class="steps">
+        <li><h3>Open the account and upgrade it</h3>
+          <p>Sign up at twilio.com with your studio email. Turn on 2-step login. Then <strong>Upgrade</strong> the account and add a card with a $20 starting balance. A trial account can't register or text real clients. Turn on auto-recharge so texts never stop because the balance ran out.</p></li>
+
+        <li><h3>Invite Forma</h3>
+          <p>Settings &rarr; Account settings &rarr; User management &rarr; <strong>Invite users</strong>. Pick the Administrator role, then Next. Type support@forma.consulting, click the plus sign, then Next and send the invite on the Review screen. Forma then connects texting to your booking site once you're approved.</p>
+          <img class="shot" src="/img/accounts/twilio-role.png" alt="Twilio role list with Administrator highlighted" loading="lazy">
+          <img class="shot" src="/img/accounts/twilio-email.png" alt="Twilio invite screen with the email box highlighted" loading="lazy"></li>
+
+        <li><h3>Buy a local number</h3>
+          <p>Open Phone numbers (under Communications in the left menu) and choose <strong>Buy a number</strong>. Search your area code, and pick a number with SMS ticked. This becomes your studio's texting number. Clients will see it, so a local area code helps. You can also buy it during step 6, when Twilio offers.</p></li>
+
+        <li><h3>Create your business profile</h3>
+          <p>Open <strong>Trust Hub</strong> and start the <strong>A2P 10DLC</strong> registration (search "A2P" in the console if you can't see it; older screens call it Messaging &rarr; Regulatory compliance &rarr; Onboarding). Start with the Customer Profile and choose <strong>Business</strong>. Fill it in:</p>
+          <ul>
+            <li><strong>Legal business name and EIN:</strong> exactly as on your IRS letter.</li>
+            <li><strong>Business type:</strong> usually Limited Liability Company. <strong>Industry:</strong> the closest match to a fitness or wellness studio.</li>
+            <li><strong>Website:</strong> your studio's main website. <strong>Region:</strong> USA and Canada.</li>
+            <li><strong>Address:</strong> the one the IRS has.</li>
+            <li><strong>Authorized representative:</strong> you. Your name, title (Owner), email and mobile.</li>
+          </ul></li>
+
+        <li><h3>Register your brand</h3>
+          <p>On the next tab, choose <strong>Low Volume Standard</strong>. It's for businesses with an EIN that send fewer than 6,000 texts a day, which is every studio. It costs $4.50 instead of $46 for Standard. Use your studio's name as the brand name (for example "O2 Studio"). Submit and wait for <strong>Approved</strong>.</p></li>
+
+        <li><h3>Register your campaign</h3>
+          <p>On the Campaign tab, let Twilio create a Messaging Service and name it after your studio. Add your number from step 3 to it. For the use case, choose <strong>Low Volume Mixed</strong>, because you'll send both booking texts and the occasional offer. Then paste the text below into each field. Replace everything in [brackets] with your own details first.</p></li>
+
+        <li><h3>Wait for approval, then tell Forma</h3>
+          <p>You'll get an email from Twilio. When the campaign shows <strong>Approved</strong>, email support@forma.consulting. Forma connects texting to your booking site, sets up text sign-in codes, and sends you a test text. If Twilio rejects anything, forward the email as it is. A rejection usually just means one field needs rewording.</p></li>
+      </ol>
+
+      <h2>Campaign wording to paste</h2>
+      <p>This is the wording approved for Mindful Owl Yoga, with the studio details swapped for [brackets]. It matches the opt-in box clients see when they sign up on your Forma booking site.</p>
+
+      <h3>Campaign description</h3>
+      <pre class="copy">This campaign sends low-volume messages from [Studio Name] ([Legal Business Name]), a [yoga / Pilates / fitness] studio in [City, ST], to clients who opted in when they created an account or booked a class through our online booking system. Messages include class booking confirmations, class reminders, waitlist notifications when a spot opens, schedule changes and cancellations, membership and account notices, and replies to client questions. We may occasionally send studio updates or offers to clients who have agreed to receive them. Messages are sent infrequently, typically a few per client per month. Clients can reply STOP to opt out or HELP for help at any time.</pre>
+      <p class="shot-cap">If you trade under a different name than your legal one, write "[Studio Name] (a DBA of [Legal Business Name])".</p>
+
+      <h3>How do end users opt in? (message flow)</h3>
+      <pre class="copy">Clients opt in on the [Studio Name] online booking site at [booking address, e.g. book.yourstudio.com] when they create an account, and can change their choice at any time in their account under Communication settings. The sign-up form has a mobile number field and a separate, unchecked checkbox that reads: "Text me offers and updates from [Studio Name]. By checking this box, I agree to receive recurring automated marketing text messages at the mobile number provided. Consent is not a condition of purchase. Msg frequency varies. Msg &amp; data rates may apply. Reply HELP for help, STOP to cancel. See Mobile Terms and Privacy Policy." The checkbox links to our Mobile Terms ([your website]/mobile-terms) and Privacy Policy ([your website]/privacy). Clients who do not check the box do not receive text messages. Mobile numbers and opt-in data are never shared with or sold to third parties or affiliates for marketing purposes. Screenshot of the opt-in checkbox: [link Forma sends you].</pre>
+
+      <h3>Sample messages</h3>
+      <p>Paste one per box. Twilio asks for at least two; adding all five helps.</p>
+      <pre class="copy">[Studio Name]: You're booked for [Class Name] with [Teacher] on [Day, MM/DD] at [Time]. Need to cancel? Manage your booking at [booking address]. Reply STOP to opt out.</pre>
+      <pre class="copy">[Studio Name]: See you tomorrow at [Time] for [Class Name]! Arrive 10 min early to settle in, and bring water. Reply STOP to opt out.</pre>
+      <pre class="copy">[Studio Name]: Good news, a spot opened in [Class Name] on [Day] at [Time] and you're in. Can't make it? Cancel at [booking address] so the next person gets it. Reply STOP to opt out.</pre>
+      <pre class="copy">[Studio Name]: Heads up, [Class Name] on [Day, MM/DD] at [Time] is now taught by [Teacher]. Questions? Call or text us at [studio phone]. Reply STOP to opt out.</pre>
+      <pre class="copy">[Studio Name]: [Offer details, e.g. 10 classes for $200] through [MM/DD]. Grab yours at [your website]/pricing. Reply STOP to opt out.</pre>
+
+      <h3>The yes/no questions</h3>
+      <ul>
+        <li>Messages contain embedded links: <strong>Yes</strong></li>
+        <li>Messages contain phone numbers: <strong>Yes</strong></li>
+        <li>Direct lending or loan content: <strong>No</strong></li>
+        <li>Age-gated content: <strong>No</strong></li>
+      </ul>
+
+      <h3>Opt-in, opt-out and help</h3>
+      <p>Leave Twilio's keywords as they are (START, STOP, HELP and the rest) and its default opt-out message. Paste these two:</p>
+      <p class="shot-cap">Opt-in message</p>
+      <pre class="copy">[Studio Name]: You're subscribed to texts about your bookings, class reminders, schedule updates and occasional offers. Msg frequency varies. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out.</pre>
+      <p class="shot-cap">Help message</p>
+      <pre class="copy">[Studio Name]: For help, call or text us at [studio phone] or email [studio email]. Reply STOP to unsubscribe. Msg &amp; data rates may apply.</pre>
+
+      <h3>Links</h3>
+      <p>Terms and conditions: [your website]/terms (or /mobile-terms). Privacy policy: [your website]/privacy.</p>
+
+      <h2>The two website pages</h2>
+      <p>Carriers reject campaigns most often because these pages are missing or don't mention texting. Add them to your website before you submit step 6. If your site already has a privacy policy, add the paragraph below to it. These are starting points, not legal advice; adjust them to your studio.</p>
+
+      <h3>Privacy Policy: add this paragraph</h3>
+      <pre class="copy">Text messaging. If you opt in to text messages from [Studio Name], we use your mobile number only to send you the messages you agreed to receive. We do not sell, rent or share your mobile number or text-messaging opt-in data and consent with third parties or affiliates for their marketing or promotional purposes. Information may be shared with the service providers that help us deliver messages, such as our texting provider, only to send those messages. You can opt out at any time by replying STOP.</pre>
+
+      <h3>Mobile Terms page (at /mobile-terms)</h3>
+      <pre class="copy">[Studio Name] Mobile Terms
+
+Program: [Studio Name] sends text messages about your bookings, class reminders, waitlist and schedule updates, account notices, and occasional studio offers to clients who opt in on our booking site.
+
+Frequency: message frequency varies, typically a few messages per month.
+
+Cost: message and data rates may apply. Check with your mobile carrier.
+
+Opt out: reply STOP at any time to stop receiving messages. You'll get one final message confirming you've been unsubscribed. Reply START to subscribe again.
+
+Help: reply HELP, call or text us at [studio phone], or email [studio email].
+
+Carriers are not liable for delayed or undelivered messages.
+
+Privacy: see our Privacy Policy at [your website]/privacy. We never sell or share your mobile number or opt-in data with third parties for marketing.</pre>
+
+      <div class="note"><p><strong>Stuck?</strong> Email support@forma.consulting with a screenshot of what you see. Never send a password, code or key.</p></div>
+      <p class="more">More guides: <a href="/studio/accounts">Accounts to open</a> · <a href="/studio/how-it-runs">How Forma runs and what it costs</a> · <a href="/studio/moving">Moving to Forma</a> · <a href="/studio/questions">Questions owners ask</a> · <a href="/studio/security">Security</a></p>
+      <p class="print-only">Forma Studio · forma.consulting/studio/texting · support@forma.consulting · December 2026</p>
+    </div>
+  </section>
+
+  <section class="closing">
+    <div class="inner">
+      <h2>Questions about your studio?</h2>
+      <p>Bring them to a call. I'll answer every one.</p>
+      <div class="hero-ctas">
+        <a href="https://calendar.app.google/4B3roxv2gDkjjVwS9" class="btn-primary" target="_blank" rel="noopener">Book a Demo</a>
+        <a href="mailto:polina@forma.consulting" class="btn-ghost">polina@forma.consulting</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-left">© 2026 Forma Consulting. All rights reserved.</div>
+      <div class="footer-right">
+        <a href="mailto:polina@forma.consulting">polina@forma.consulting</a>
+        <span class="footer-divider">|</span>
+        <a href="tel:4046428669">404-642-8669</a>
+        <span class="footer-divider">|</span>
+        <a href="https://www.linkedin.com/in/denissova/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

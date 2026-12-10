@@ -217,3 +217,6 @@ footer { padding: 40px 32px; background: var(--dark); border-top: 1px solid rgba
 .shot { display: block; max-width: 100%; max-height: 440px; width: auto; margin: 16px 0 6px; border: 1px solid var(--light-mid); border-radius: 8px; }
 .shot-cap { font-size: 13px; color: #64748B; margin: 0 0 4px; }
 @media print { .shot { max-height: 300px; break-inside: avoid; } }
+
+pre.copy { white-space: pre-wrap; word-wrap: break-word; background: white; border: 1px solid var(--light-mid); border-left: 4px solid var(--accent); border-radius: 8px; padding: 14px 18px; margin: 10px 0 14px; font-family: inherit; font-size: 15px; line-height: 1.55; }
+@media print { pre.copy { break-inside: avoid; } }
